@@ -1,0 +1,80 @@
+# Pricing transcribed from the provider's own page — see provenance. Numbers are quoted, not derived.
+generated: '2026-10-28'
+method: searched
+source: https://www.aifordatabase.com/pricing/
+sources:
+- https://www.aifordatabase.com/pricing/
+provenance:
+  tool: engine/economics/harvest_pricing.py
+  run: 20261028T141238
+  grounding: every price_text was found verbatim in the fetched page text
+audience: business-product
+pricing_basis: per-seat
+delivery:
+  delivery: managed+licensed
+  method: page
+  read: '2026-10-28'
+  evidence: The self-hosting option remains available separately. Contact us to discuss running AI for
+    Database in your own environment.
+  managed_tier: Pro
+published: true
+note: Annual billing stated as $96 per user for Pro or $288 for Team (20% off). Self-hosting mentioned
+  as available separately, no price given.
+plan_count: 3
+currency: USD
+plans:
+- name: Pro
+  price_text: $ 10 per user / month · billed monthly
+  price: 10
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: $10 in credits per user, per payment; unlimited workflows, webhook integrations, dashboards
+  overage: Top-ups available in $10, $25, $50, and $100 amounts
+- name: Team
+  price_text: $ 30 per user / month · billed monthly
+  price: 30
+  currency: USD
+  period: month
+  unit: per user
+  included_quota: $30 in credits per user, per payment; everything in Pro plus per-user connection assignments,
+    audit logs
+  overage: Top-ups available in $10, $25, $50, and $100 amounts
+- name: Enterprise
+  price_text: Custom
+  period: none
+  included_quota: Agreed in your plan
+rate_limit_statements:
+- No weekly limits or monthly resets
+- AI usage pauses when your balance runs out
+x-canonical:
+  generated: '2026-12-04'
+  vocabulary: engine/economics/plans-canonical.yml
+  models:
+  - seat
+  units:
+  - seat
+  plans:
+  - name: Pro
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Team
+    access: other
+    model: seat
+    model_how: derived
+    units:
+    - seat
+    periods:
+    - month
+  - name: Enterprise
+    access: other
+    model: unstated
+    model_how: derived
+    units: []
+    periods:
+    - none
